@@ -8,10 +8,12 @@
 
 namespace Magefan\ConflictDetector\Controller\Adminhtml\Index;
 
+use Magento\Framework\App\Action\HttpGetActionInterface;
+
 /**
  * ConflictDetector list controller
  */
-class Index extends \Magento\Backend\App\Action
+class Index extends \Magento\Backend\App\Action implements HttpGetActionInterface
 {
      /**
      * Authorization level of a basic admin session
